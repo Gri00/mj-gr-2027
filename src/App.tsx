@@ -3,7 +3,7 @@ import DetailsSection from './components/DetailsSection'
 
 function App() {
   return (
-    <main className="min-h-screen bg-paper">
+    <main className="min-h-screen">
       <InvitationScene />
       <DetailsSection />
     </main>
